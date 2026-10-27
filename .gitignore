@@ -1,0 +1,56 @@
+# 모델 파일 (Model Files)
+*.pt
+*.pth
+
+# training data
+cityscale/20cities
+cityscale/processed
+debug
+spacenet/RGB_1.0_meter
+spacenet/processed
+
+# metrics
+cityscale_metrics/*.json
+spacenet_metrics/*.json
+compute_threshold/dump
+
+# 캐시 / 컴파일 산출물 (Cache / Compilation Output)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 로그 (Logs)
+*.log
+log/
+logs/
+wandb/
+
+# 출력 폴더 (Output Folders)
+output/
+outputs/
+runs/
+checkpoints/
+save/
+lightning_logs/
+rtree/
+
+# 환경 변수 파일 (Environment Variable Files)
+.env
+.env.*
+
+# bash 파일 (Bash Files)
+train*.bash
+
+# txt 파일 (txt Files)
+*.txt
+
+.venv/
+.idea/
+tmp/
+*.ckpt.DS_Store
